@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 268" role="img" aria-label="Illustration of Vancouver City Hall with the North Shore mountains">
+<defs>
+<pattern id="windows" width="17" height="18" patternUnits="userSpaceOnUse"><rect x="1" y="2" width="9" height="12" fill="#145365"/><path d="M5.5 2v12M1 7h9" stroke="#70bcaf"/></pattern>
+<pattern id="shade" width="14" height="18" patternUnits="userSpaceOnUse"><path d="M0 2h8v12H0z" fill="#143854"/><path d="M4 2v12M0 7h8" stroke="#4d8d96"/></pattern>
+<pattern id="lines" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 1h5" stroke="#103350" opacity=".18"/></pattern>
+<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffd872"/><stop offset="1" stop-color="#ff8b60"/></linearGradient>
+<g id="pine"><path d="M0 0l-7 31 3-2-8 25 5-2-9 23h32L7 52l5 2-8-25 3 2Z"/></g>
+<g id="clock"><circle r="20" fill="#fffcdb" stroke="#103350" stroke-width="3"/><circle r="15" fill="none" stroke="#103350" stroke-dasharray="1.7 6.16" stroke-width="4"/><path d="M-8-5 0 0l10-7" fill="none" stroke="#103350" stroke-width="3" stroke-linecap="round"/></g>
+</defs>
+<circle cx="158" cy="150" r="102" fill="url(#sun)"/><circle cx="158" cy="150" r="102" fill="url(#lines)"/>
+<path fill="#58b9bc" d="m0 190 40-26 26-3 40-34 17 9 45-42 18 15 12-3 57 39 64-30 16 4 32-28 8 5 53-33 72 58v147H0Z"/>
+<path fill="#d5eee5" d="m136 126 32-32 18 15 11-2 20 17-32-7-12-10-12 14-1-9zm239-30 53-33 47 38-38-19 2 10-14-12-23 22 5-17Z"/>
+<path fill="#21617c" d="m0 218 96-44 24-19 23 12 17-7 74 34 116-40 55-29 12 1 59-22 24 8v156H0Z"/>
+<path fill="#1a4966" d="m0 235 117-41 40 12 67-18 109 6 136-49 31 12v111H0Z"/>
+<path d="M37 89h75m-70 7h37M178 72h48m116-21h58m-272 149h-51m52-7H97" stroke="#fff8cd" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M193 42q11-3 15 5 4-8 14-7m-57 19q9-2 12 5 3-6 12-5m175-35q7-3 11 3 4-7 10-5" stroke="#9bded8" fill="none" stroke-width="2"/>
+<g fill="#13364e"><use href="#pine" x="104" y="185"/><use href="#pine" x="74" y="204"/><use href="#pine" x="427" y="159"/><use href="#pine" x="464" y="144"/></g>
+<path stroke="#eeebce" stroke-width="2" d="M272 14v42"/><path fill="#ff795e" d="M273 14q11-4 19 0t15-1v14q-10 4-16 0t-18 1Z"/>
+<path d="M134 268V167h51v-21h32V98h17V63h13V50h48v13h12v35h17v48h28v21h55v101Z" fill="#a8dfd2"/>
+<path d="M270 268V50h25v13h12v35h17v48h28v21h55v101Z" fill="#4c989b"/>
+<path d="M232 64h76M217 99h106m-139 48h169M130 167h281" stroke="#103350" stroke-width="5"/>
+<path fill="#fff0cb" d="M242 48h39v15h-39zM232 65h55v33h-55zM211 99h82v169h-82z"/>
+<path fill="url(#windows)" d="M137 177h85v86h-85zM188 153h31v10h-31zM222 112h67v150h-67z"/>
+<path fill="url(#shade)" d="M296 109h25v150h-25zM327 153h21v10h-21zM328 177h76v82h-76z"/>
+<path d="M224 112h65m-65 91h65" stroke="#103350" stroke-width="4"/>
+<path d="M214 99v163m77-163v163M135 169v94m84-160v157" stroke="#d2eacf" stroke-width="4"/>
+<use href="#clock" x="259" y="82"/>
+<path fill="#ffefcf" d="M205 215h91v53h-91z"/><path fill="#185069" d="M218 231h65v37h-65z"/><path d="M210 220h81m-88 37h97m-103 7h109" stroke="#143452" stroke-width="4"/>
+<path d="M232 230v24m17-24v24m17-24v24" stroke="#a9dfcf" stroke-width="5"/>
+<g fill="#0e304c"><path d="M0 239q112-25 186 16l20 13H0zm500 29H295q74-46 205-52Z"/><use href="#pine" transform="translate(136 166) scale(1.4)"/><use href="#pine" x="169" y="187"/><use href="#pine" transform="translate(398 132) scale(1.8)"/><use href="#pine" x="358" y="186"/><use href="#pine" x="447" y="161"/></g>
+<g fill="#40cab6"><use href="#pine" transform="translate(98 219) scale(.68)"/><use href="#pine" transform="translate(123 194) scale(1.1)"/><use href="#pine" transform="translate(428 194) scale(1.05)"/></g>
+</svg>

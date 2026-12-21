@@ -1,16 +1,26 @@
 {
-  "id": "coolcode-tool-template",
-  "title": "CoolCode Tool Starter",
-  "description": "A browser-only example that trims lines and removes exact duplicates.",
-  "category": "security",
-  "tags": ["text", "lines", "duplicates"],
-  "icon": "scan-search",
-  "url": "/coolcode-tool-template/",
-  "source": "https://github.com/jsdyer/coolcode-tool-template",
+  "id": "afterthevote",
+  "title": "After the Vote",
+  "description": "Follow Vancouver council motions from the recorded vote to staff reports, changed priorities and signs of implementation.",
+  "category": "explorers",
+  "tags": [
+    "Vancouver",
+    "City Council",
+    "municipal votes",
+    "councillors",
+    "minutes",
+    "motions",
+    "staff memos",
+    "accountability",
+    "British Columbia"
+  ],
+  "icon": "landmark",
+  "url": "/afterthevote/",
+  "source": "https://github.com/jsdyer/afterthevote",
   "hosting": "project",
   "access": "browser",
   "data_info": {
-    "mode": "local",
-    "detail": "The browser reads the text you paste and compares its lines."
+    "mode": "snapshot",
+    "detail": "Selected Vancouver council votes, March 2026 priorities and public memos reviewed December 21, 2026."
   }
 }

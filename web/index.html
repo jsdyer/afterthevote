@@ -1,40 +1,92 @@
 <!doctype html>
-<html lang="en-CA" data-theme="forest">
+<html lang="en-CA" data-theme="harbour">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="{{DESCRIPTION}}">
-  <title>{{TITLE}} · CoolCode</title>
+  <meta name="theme-color" content="#0f324f">
+  <title>What happened to Vancouver council motions? · After the Vote · CoolCode</title>
   <link rel="stylesheet" href="./style.css">
+  <link rel="icon" href="./clock.svg" type="image/svg+xml">
   <script type="module" src="./app.mjs"></script>
   {{VISIT_COUNTER}}
 </head>
 <body data-tool-id="{{TOOL_ID}}">
-  <a class="skip" href="#main">Skip to content</a>
-  <header><a href="https://coolcode.ca/">← CoolCode.ca</a><a href="{{SOURCE_URL}}">Source &amp; instructions ↗</a></header>
-  <main id="main">
-    <h1>{{TITLE}}</h1>
-    <p class="intro">{{DESCRIPTION}}</p>
-    {{COMMITMENTS}}
-    <section aria-labelledby="example-title">
-      <h2 id="example-title">Remove duplicate lines</h2>
-      <p>Edit the city names or paste your own list, one item per line. The first copy of each line keeps its place.</p>
-      <p id="status" role="status" aria-live="polite">3 unique lines. 1 duplicate removed.</p>
-      <div class="panels">
-        <div><label for="input">Original lines</label><textarea id="input" rows="5" maxlength="100000" spellcheck="false" placeholder="Paste one item per line">Halifax
-Langley
-Halifax
-Vancouver</textarea></div>
-        <div><label for="output">Cleaned lines</label><textarea id="output" rows="5" readonly spellcheck="false">Halifax
-Langley
-Vancouver</textarea></div>
+<a class="skip" href="#main">Skip to motions</a>
+<header class="bar">
+  <nav class="wrap">
+    <a href="https://coolcode.ca/">← CoolCode.ca</a>
+    <div><a href="./motions/">Motion index</a><a href="#method">Sources</a></div>
+  </nav>
+</header>
+<main id="main" data-no-coolcode-discovery>
+  <div class="mast">
+    <div class="wrap">
+      <div class="intro">
+        <p class="eyebrow"><span>Vancouver</span> &nbsp; / &nbsp; Council records</p>
+        <h1>{{TITLE}}</h1>
+        <p>What happened after City Hall voted? Trace a motion through staff reports, changes in priority and evidence of what followed.</p>
+        {{COMMITMENTS}}
       </div>
-      <div class="actions"><button id="sample" type="button">Restore example</button><button id="clear" type="button">Clear</button><button id="copy" type="button" hidden>Copy result</button></div>
-      <noscript><p>This tool needs JavaScript to process your text. The source is available above.</p></noscript>
-    </section>
+      <img alt="" class="hall" width="500" height="268" src="./hall.svg">
+    </div>
+  </div>
+  <div class="band">
+    <div class="wrap">
+      <span><b><!-- total --> files</b> · March 2026 review</span>
+      <span>Checked <!-- checked --></span>
+      <a href="./evidence.csv" download>Download evidence CSV ↓</a>
+    </div>
+  </div>
+  <div class="wrap grid">
+    <aside class="index" aria-label="Select a Vancouver motion">
+      <!-- filters -->
+      <noscript>Open a motion below to read the votes and sources.</noscript>
+      <ul class="choices"><!-- rows --></ul>
+      <a class="browse" href="./motions/">Browse by appendix number →</a>
+    </aside>
+    <div class="reader">
+      <div id="compare" class="compare js">
+        <label for="second">Compare files</label>
+        <select id="second"><option value="">Choose another motion…</option><!-- options --></select>
+      </div>
+      <section id="contrast" class="contrast" aria-label="Compare selected motions" hidden>
+        <div class="line"><h2>Two paths from a vote</h2><button id="single">Close</button></div>
+        <div id="pair"></div>
+        <p class="note">Days run from each original vote to the latest dated entry shown. They measure a span of evidence, not time to completion.</p>
+        <div class="line"><button id="swap">Swap motions</button><a id="share" href="./">Link to comparison →</a></div>
+      </section>
+      <div id="selected" tabindex="-1" data-first="<!-- default -->"><!-- featured --></div>
+    </div>
+  </div>
+  <div class="wrap">
     <!-- common-use-links -->
-    <aside aria-label="Privacy"><strong>Stays on your device.</strong> The browser processes your text in this tab. Reloading clears it.</aside>
-  </main>
-  <footer>Part of <a href="https://coolcode.ca/">the CoolCode collection</a>. {{ISSUE_LINK}}</footer>
+    <section id="method">
+      <p class="eyebrow">About the records</p>
+      <h2>What counts as evidence?</h2>
+      <div class="columns">
+        <div>
+          <h3>Read the original vote</h3>
+          <p>Expand the tally to see individual votes, including abstentions, absences and conflicts. The minutes distinguish an amendment from the final vote. For standing committees, the displayed division is the committee vote. The March report identifies the directions as passed.</p>
+          <p><a href="https://opendata.vancouver.ca/explore/dataset/council-voting-records/">Vancouver voting records</a> · <a href="./divisions.json">Selected votes in JSON</a></p>
+        </div>
+        <div>
+          <h3>Check the date</h3>
+          <p>The March review looks back at outstanding work at the end of 2025. A and B refer to its two appendices. Staff proposed keeping A files on course and adjusting B files. Council voted on the overall allocation on March 10.</p>
+          <p><a href="https://council.vancouver.ca/20260310/documents/r7.pdf">March staff report</a> · <a href="https://council.vancouver.ca/20260310/documents/regu20260310min.pdf#page=16">Decision, page 16</a></p>
+        </div>
+        <div>
+          <h3>Compare the follow-up</h3>
+          <p>These are selected files reviewed by CoolCode. A staff response can describe an idea. A later decision can approve a plan. Public evidence includes reported actions or a visible service. None alone proves all the original requests were fulfilled. A missing entry never means work stopped.</p>
+          <p><a href="https://vancouver.ca/your-government/city-managers-emails-and-memos-to-mayor-and-council.aspx">City Manager’s archive</a> · <a href="{{SOURCE_URL}}">Source and method</a></p>
+        </div>
+      </div>
+      <p class="note">For related research, <a href="https://coolcode.ca/civiclookup/">find your elected representatives in Civic Lookup</a> or <a href="https://coolcode.ca/documenttrail/">compare saved government documents in Document Trail</a>.</p>
+      <p class="note">Search terms remain in this tab. Share links contain public file IDs only. Election links send the displayed name to Municipal Ballot when opened. This independent guide reflects the checked edition and can omit later developments.</p>
+    </section>
+  </div>
+  <!-- library -->
+</main>
+<footer class="wrap">By Jeffrey Dyer · Contains information licensed under the <a href="https://opendata.vancouver.ca/pages/licence/">Open Government Licence – Vancouver</a>. {{ISSUE_LINK}}</footer>
 </body>
 </html>

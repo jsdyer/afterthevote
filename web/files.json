@@ -1,0 +1,419 @@
+{
+  "date": "2026-12-21",
+  "default": "speaker-updates",
+  "cases": [
+    {
+      "slug": "speaker-updates",
+      "item": "A47",
+      "topic": "City hall",
+      "title": "Council updates beyond X",
+      "office": "City Clerk",
+      "headline": "Vancouver now points speakers to both X and Threads.",
+      "request": "Explore another way to follow speaker numbers during a meeting, consider the City website as the primary channel and explain the transition to residents. The amendment added the idea of an additional channel.",
+      "minutes": "https://council.vancouver.ca/20251210/documents/cfsc20251210min.pdf#page=30",
+      "votes": {
+        "11253": "Amendment",
+        "11254": "Motion as amended"
+      },
+      "outcome": "Public evidence",
+      "steps": [
+        {
+          "date": "2026-04-22",
+          "title": "A second channel proposed",
+          "text": "The Clerk’s memo, dated April 21 and sent the next day, names Threads alongside X. YouTube chat and a City-hosted feed would still need study. The subject line uses April 14.",
+          "link": "https://vancouver.ca/files/cov/2026-04-22-council-memo-exploring-alternatives-to-x-april-14-2026-rts-18396.pdf#page=3",
+          "votes": {}
+        },
+        {
+          "date": "2026-12-21",
+          "title": "Both accounts listed",
+          "text": "The City’s guide for speakers linked to @VanCityClerk on both networks when checked. This is the observation date. The guide gives no launch date.",
+          "link": "https://vancouver.ca/your-government/prepare-to-speak-at-a-meeting-or-hearing.aspx",
+          "votes": {}
+        }
+      ],
+      "open": "The guide cannot establish when the second channel began, how often either feed updates or whether a login-free City feed exists.",
+      "related": "ballot",
+      "checkpoint": "The April memo targeted the end of Q3 2026 for the second channel. The check came after September 30, so it cannot establish on-time delivery."
+    },
+    {
+      "slug": "council-pay",
+      "item": "A34",
+      "topic": "City hall",
+      "title": "Publishing council compensation",
+      "office": "City Clerk",
+      "headline": "The Clerk reported that the disclosures were public.",
+      "request": "Make it easier to see compensation for extra City roles and appointments to publicly funded outside agencies.",
+      "minutes": "https://council.vancouver.ca/20250917/documents/pspc20250917min.pdf#page=34",
+      "votes": {
+        "10970": "Final motion as amended"
+      },
+      "outcome": "Public evidence",
+      "steps": [
+        {
+          "date": "2026-04-13",
+          "title": "Implementation reported",
+          "text": "The Clerk reported implementing the disclosure motion and directed readers to the 2024 compensation figures on the City website. The reporting year differs from the release year.",
+          "link": "https://vancouver.ca/files/cov/2026-04-13-council-motion-update-strengthening-public-trust-and-transparency.pdf#page=1",
+          "votes": {}
+        }
+      ],
+      "open": "The message documents publication. It does not audit the amounts or confirm coverage in later years.",
+      "related": "ballot",
+      "checkpoint": ""
+    },
+    {
+      "slug": "champlain-trails",
+      "item": "A35",
+      "topic": "Public spaces",
+      "title": "Protecting Champlain Heights trails",
+      "office": "Deputy City Manager",
+      "headline": "Staff identified obstacles to permanent park designation.",
+      "request": "Assess park designation and other ways to protect forest trails. Include local stewardship groups in the work.",
+      "minutes": "https://council.vancouver.ca/20251008/documents/cfsc20251008min.pdf#page=14",
+      "votes": {
+        "11014": "Motion"
+      },
+      "outcome": "Staff response",
+      "steps": [
+        {
+          "date": "2026-03-18",
+          "title": "The land question",
+          "text": "Staff described several City land funds, long leases and unresolved housing needs. They said further planning would be needed and no staff were assigned to designation work at that time.",
+          "link": "https://vancouver.ca/files/cov/2026-03-18-refm-council-memo-response-to-motion-protecting-the-champlain.pdf#page=3",
+          "votes": {}
+        }
+      ],
+      "open": "An environmentally sensitive designation alone does not establish that a trail has become permanent parkland.",
+      "related": "trails",
+      "checkpoint": ""
+    },
+    {
+      "slug": "kitsilano-pool",
+      "item": "A13",
+      "topic": "Public spaces",
+      "title": "Replacing Kitsilano Pool",
+      "office": "Board of Parks and Recreation",
+      "headline": "Staff favoured protecting the pool while seeking replacement funds.",
+      "request": "Study how to replace the pool, develop fundraising options with Park Board staff and consider sponsorship.",
+      "minutes": "https://council.vancouver.ca/20240626/documents/cfsc20240626min.pdf#page=15",
+      "votes": {
+        "10110": "Motion"
+      },
+      "outcome": "Staff response",
+      "steps": [
+        {
+          "date": "2026-03-26",
+          "title": "A study weighs two time frames",
+          "text": "The study compared renewal and replacement. Staff proposed protecting the existing pool while pursuing longer-term fundraising. Their memo puts the vote on June 24. The vote ledger and minutes both say June 26.",
+          "link": "https://vancouver.ca/files/cov/2026-03-26-council-memo-reimagining-and-replacing-kitsilano-outdoor-pool.pdf#page=3",
+          "votes": {}
+        }
+      ],
+      "open": "An option in a feasibility study is only a recommendation. Capital approval and construction need their own records.",
+      "related": "bike",
+      "checkpoint": "Clause D called for a fundraising plan by the end of July 2024. The later feasibility update alone cannot establish what arrived that July."
+    },
+    {
+      "slug": "food-grants",
+      "item": "A14",
+      "topic": "Community",
+      "title": "Funding community food programs",
+      "office": "Arts, Culture and Community Services",
+      "headline": "An increase in food grants and a possible new pilot appear in separate parts of the response.",
+      "request": "Assess how to fund neighbourhood food programs, Indigenous food sovereignty and food recovery.",
+      "minutes": "https://council.vancouver.ca/20240724/documents/cfsc20240724min.pdf#page=23",
+      "votes": {
+        "10181": "Motion as amended"
+      },
+      "outcome": "Public evidence",
+      "steps": [
+        {
+          "date": "2026-07-31",
+          "title": "Grant figures reported",
+          "text": "The memo gives $184,700 for 2025 and $223,700 for 2026. Those figures differ by $39,000, while the same paragraph describes a $40,000 increase. Staff were still exploring the proposed Indigenous grant pilot.",
+          "link": "https://vancouver.ca/files/cov/2026-07-31-council-memo-closing-the-gap-food-systems-funding-rts-17887.pdf#page=4",
+          "votes": {}
+        }
+      ],
+      "open": "The source leaves the $1,000 discrepancy unresolved. The figures concern approved grants and cannot establish what recipients ultimately spent.",
+      "related": "ballot",
+      "checkpoint": "The memo targeted a pilot recommendation in the Q4 2026 grants report and a broader discussion in early 2027."
+    },
+    {
+      "slug": "railtown",
+      "item": "A25",
+      "topic": "Neighbourhoods",
+      "title": "Planning the future of Railtown",
+      "office": "Planning, Urban Design and Sustainability",
+      "headline": "Staff documented public input and technical work on the district plan.",
+      "request": "Look at ways to support creative businesses and other jobs in Railtown through planning and land use changes.",
+      "minutes": "https://council.vancouver.ca/20250709/documents/pspc20250709min.pdf#page=25",
+      "votes": {
+        "10851": "Final motion as amended"
+      },
+      "outcome": "Staff response",
+      "steps": [
+        {
+          "date": "2026-08-21",
+          "title": "Planning work under way",
+          "text": "Staff described an online survey, two community events and a focus group. Heritage, design and economic assessments were feeding into the plan.",
+          "link": "https://vancouver.ca/files/cov/2026-8-21-memo-council-railtown-area-planning-program-update.pdf#page=1",
+          "votes": {}
+        }
+      ],
+      "open": "Public input and technical studies leave open which land use changes, if any, Council ultimately adopted.",
+      "related": "views",
+      "checkpoint": ""
+    },
+    {
+      "slug": "gastown",
+      "item": "A7",
+      "topic": "Public spaces",
+      "title": "Water Street and Gastown",
+      "office": "Engineering Services",
+      "headline": "A seasonal street announcement and a longer-term plan followed different paths.",
+      "request": "Repair hazards on Water Street and begin designing streets and public spaces with the community.",
+      "minutes": "https://council.vancouver.ca/20230510/documents/cfsc20230510min.pdf#page=23",
+      "votes": {
+        "9267": "Motion"
+      },
+      "outcome": "Later decision",
+      "steps": [
+        {
+          "date": "2026-03-25",
+          "title": "Sundays announced",
+          "text": "Engineering staff announced a plan to run a pedestrian zone on Sundays from July 5 to September 6, noon to 8 pm. The note also flagged a separate spring decision on the district plan.",
+          "link": "https://vancouver.ca/files/cov/2026-03-25-memo-2026-water-st-pedestrian-zone.pdf#page=1",
+          "votes": {}
+        },
+        {
+          "date": "2026-04-22",
+          "title": "Public spaces plan approved",
+          "text": "The committee approved the amended plan. The tally includes a declared conflict, which is recorded separately from an absence.",
+          "link": "https://council.vancouver.ca/20260422/documents/cfsc20260422min.pdf#page=4",
+          "votes": {
+            "11543": "Plan as amended"
+          }
+        }
+      ],
+      "open": "The announcement describes a proposed summer schedule. The plan vote cannot confirm that every event went ahead.",
+      "related": "views",
+      "checkpoint": ""
+    },
+    {
+      "slug": "vision-zero",
+      "item": "A26",
+      "topic": "Transport",
+      "title": "Vision Zero and major streets",
+      "office": "Engineering Services",
+      "headline": "Council adopted the mobility plan with a major-street exception.",
+      "request": "Refresh the City’s approach to preventing deaths and serious injuries on the roads.",
+      "minutes": "https://council.vancouver.ca/20250709/documents/pspc20250709min.pdf#page=19",
+      "votes": {
+        "10848": "Motion as amended"
+      },
+      "outcome": "Later decision",
+      "steps": [
+        {
+          "date": "2026-06-09",
+          "title": "Two votes on the new plan",
+          "text": "Clause A passed without the near-term major-street speed action. Clause B directed staff away from major-street speed reductions. The June 2 meeting continued on June 9.",
+          "link": "https://council.vancouver.ca/20260602/documents/regu20260602min.pdf#page=10",
+          "votes": {
+            "11732": "Clause A",
+            "11733": "Clause B"
+          }
+        }
+      ],
+      "open": "The plan describes policy direction. A decision alone supplies no measurements of changes in speeds, collisions or injuries.",
+      "related": "street",
+      "checkpoint": ""
+    },
+    {
+      "slug": "vanstat",
+      "item": "A38",
+      "topic": "City hall",
+      "title": "Opening service performance data",
+      "office": "Deputy City Manager",
+      "headline": "The VanStat pilot reached the council table with a facilities review.",
+      "request": "Test a program for tracking service performance, with an evaluation and recommendations about expanding it.",
+      "minutes": "https://council.vancouver.ca/20251008/documents/cfsc20251008min.pdf#page=12",
+      "votes": {
+        "11012": "Amendment",
+        "11013": "Motion"
+      },
+      "outcome": "Later decision",
+      "steps": [
+        {
+          "date": "2026-05-20",
+          "title": "Facilities data discussed",
+          "text": "A VanStat presentation led to a request for an index of all 696 City-owned assets with repair costs and priorities, alongside a change in the infrastructure levy.",
+          "link": "https://council.vancouver.ca/20260520/documents/cfsc20260520min.pdf#page=3",
+          "votes": {
+            "11639": "Facilities motion as amended"
+          }
+        }
+      ],
+      "open": "The meeting confirms the program was in use. A presentation does not settle whether it improved service or reached every department.",
+      "related": "street",
+      "checkpoint": "The pilot motion requested an evaluation three to six months after implementation. A vote date alone cannot start that clock."
+    },
+    {
+      "slug": "inclusion-plan",
+      "item": "A9",
+      "topic": "Community",
+      "title": "Safety and inclusion plan renewal",
+      "office": "Arts, Culture and Community Services",
+      "headline": "Council renewed the plan before the March list came to a vote.",
+      "request": "Renew the safety and inclusion plan for trans, gender diverse and Two-Spirit communities. The later report uses the abbreviation 2STGD+.",
+      "minutes": "https://council.vancouver.ca/20231129/documents/pspc20231129min.pdf#page=10",
+      "votes": {
+        "9674": "Motion as amended"
+      },
+      "outcome": "Later decision",
+      "steps": [
+        {
+          "date": "2026-02-24",
+          "title": "Renewal approved",
+          "text": "The 2026 renewal came before Council as report R1. Compare that date with the March review, which looks back at work outstanding at the end of December.",
+          "link": "https://council.vancouver.ca/20260224/documents/regu20260224min.pdf#page=5",
+          "votes": {
+            "11406": "Action plan renewal"
+          }
+        },
+        {
+          "date": "2026-02-25",
+          "title": "The City explains the connection",
+          "text": "A release circulated by the City connects the renewed plan directly to the November 2023 request and describes actions for 2026.",
+          "link": "https://vancouver.ca/files/cov/2026-2-24-upcoming-release-renewed-2stgd-safety-and-inclusion-action-plan.pdf#page=2",
+          "votes": {}
+        }
+      ],
+      "open": "Approval of the renewed framework is distinct from delivering its individual actions. The March listing is a historical snapshot.",
+      "related": "ballot",
+      "checkpoint": ""
+    },
+    {
+      "slug": "cornwall",
+      "item": "B10",
+      "topic": "Transport",
+      "title": "Cornwall Avenue safety",
+      "office": "Engineering Services",
+      "headline": "The speed limit changed. The City narrowed further work.",
+      "request": "Extend the slow zone on Cornwall and examine additional safety measures, including a link for cycling and scooters.",
+      "minutes": "https://council.vancouver.ca/20230426/documents/pspc20230426min.pdf#page=14",
+      "votes": {
+        "9217": "Motion as amended"
+      },
+      "outcome": "Scaled back",
+      "steps": [],
+      "open": "Staff reported implementing the speed reduction and recommended ending further site-specific work. The separate amendment to keep this file in Appendix A lost.",
+      "related": "bike",
+      "checkpoint": "The vote requested a lane feasibility report by the end of 2023. The 2026 review speaks to priorities and does not establish whether the report met that deadline."
+    },
+    {
+      "slug": "rapidbus",
+      "item": "B11",
+      "topic": "Transport",
+      "title": "RapidBus on Marine Drive",
+      "office": "Engineering Services",
+      "headline": "The revised work list left out the Marine Drive RapidBus.",
+      "request": "Advance transit corridors with TransLink. Clause D concerned a study request. The Marine Drive proposal appeared in clause E.",
+      "minutes": "https://council.vancouver.ca/20231004/documents/pspc20231004min.pdf#page=9",
+      "votes": {
+        "9515": "Clauses A to C and E",
+        "9516": "Clause D"
+      },
+      "outcome": "Scaled back",
+      "steps": [],
+      "open": "The March allocation excluded a Marine Drive RapidBus and tied a 41st/49th corridor study to funding. That City decision cannot establish TransLink’s final plans.",
+      "related": "transit",
+      "checkpoint": ""
+    },
+    {
+      "slug": "pets-and-rentals",
+      "item": "B20",
+      "topic": "Housing",
+      "title": "Pet-friendly rentals",
+      "office": "Planning, Urban Design and Sustainability",
+      "headline": "The City moved this work toward a wider tenant policy review.",
+      "request": "Examine protections for tenants with pets when buildings are redeveloped and encourage more pet-friendly rental homes.",
+      "minutes": "https://council.vancouver.ca/20250416/documents/cfsc20250416min.pdf#page=13",
+      "votes": {
+        "10640": "Motion as amended"
+      },
+      "outcome": "Postponed",
+      "steps": [],
+      "open": "A place in a future review leaves the policy outcome open. The motion itself does not change a tenant’s lease.",
+      "related": "rentals",
+      "checkpoint": "Staff identified a citywide review expected to start in Q4 2026. That was a proposed start window, not a completion deadline."
+    },
+    {
+      "slug": "tenant-relocation",
+      "item": "B24",
+      "topic": "Housing",
+      "title": "Who qualifies for relocation help?",
+      "office": "Planning, Urban Design and Sustainability",
+      "headline": "Council postponed the work to consider it in a broader review.",
+      "request": "Ask staff to propose a clarification for rentals under one landlord and consider buildings converted to rentals after a strata windup.",
+      "minutes": "https://council.vancouver.ca/20250723/documents/cfsc20250723min.pdf#page=24",
+      "votes": {
+        "10899": "Motion as amended"
+      },
+      "outcome": "Postponed",
+      "steps": [],
+      "open": "Neither the request nor the March allocation establishes eligibility for any particular tenant.",
+      "related": "rentals",
+      "checkpoint": "Staff expected to scope or begin the larger citywide review in Q4 2026. Further decisions would need separate evidence."
+    },
+    {
+      "slug": "halloween",
+      "item": "B26",
+      "topic": "Neighbourhoods",
+      "title": "Halloween street safety",
+      "office": "Engineering Services",
+      "headline": "A Halloween permit idea was struck before the remaining work was postponed.",
+      "request": "Refer ideas about block parties and Halloween communications to staff for information. The successful referral dropped the proposed dedicated permit.",
+      "minutes": "https://council.vancouver.ca/20251029/documents/pspc20251029min.pdf#page=7",
+      "votes": {
+        "11067": "Referral"
+      },
+      "outcome": "Postponed",
+      "steps": [],
+      "open": "The March report described competition for event-safety staff time. It gives no date for restarting work. A carried referral did not create a new permit.",
+      "related": "street",
+      "checkpoint": "The communications clause referenced October 2026. The March decision changed staff priorities before that month."
+    }
+  ],
+  "related": {
+    "ballot": [
+      "Explore the Vancouver council race",
+      "municipalballot/?area=BC%3AVancouver&year=2022&q=Councillor"
+    ],
+    "views": [
+      "Open Vancouver view corridors in Sightlines",
+      "sightlines/results/vancouver/"
+    ],
+    "street": [
+      "Inspect Vancouver 311 requests in Streetwork Diary",
+      "streetworkdiary/?city=vancouver"
+    ],
+    "trails": [
+      "Explore mapped Vancouver paths in Trailglass",
+      "trailglass/?region=vancouver"
+    ],
+    "rentals": [
+      "Check Vancouver rental properties in Building Report",
+      "buildingreport/cities/vancouver/"
+    ],
+    "bike": [
+      "Compare bicycle counts at Burrard and Cornwall",
+      "bikecounts/results/burrard-bridge-bicycle-counts/"
+    ],
+    "transit": [
+      "Check Vancouver transit service in Transit Receipt",
+      "transitreceipt/"
+    ]
+  }
+}

@@ -9,6 +9,7 @@ import tempfile
 from urllib.parse import urlsplit
 
 from navigation import finish_navigation
+from motions import generate, DATASET
 from search_metadata import add_search_metadata
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -93,7 +94,12 @@ def render_page(page, tool, asset_prefix):
         page = page.replace(placeholder, markup if on_coolcode else "")
     if re.search(r"\{\{[A-Z_]+\}\}", page):
         raise ValueError("Unresolved template placeholder in web/index.html")
-    return add_search_metadata(page, tool)
+    return add_search_metadata(page, tool, category="ReferenceApplication", datasets=[{
+        "@type": "Dataset", "@id": DATASET, "url": DATASET, "name": "Council voting records",
+        "creator": {"@type":"Organization","name":"City of Vancouver"},
+        "license":"https://opendata.vancouver.ca/pages/licence/",
+        "description":"Individual recorded votes at Vancouver council and committee meetings."
+    }])
 
 
 def build(root=ROOT):
@@ -109,6 +115,7 @@ def build(root=ROOT):
         shutil.copytree(web, stage)
         index = stage / "index.html"
         page = index.read_text(encoding="utf-8")
+        page = generate(stage,tool,page)
         common = read_common_pages(root)
         links = ' · '.join(f'<a href="./{entry["slug"]}/">{escape(entry["title"])}</a>' for entry in common)
         marker = "<!-- common-use-links -->"
